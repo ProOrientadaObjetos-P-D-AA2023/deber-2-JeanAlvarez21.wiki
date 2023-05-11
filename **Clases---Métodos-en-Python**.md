@@ -1,5 +1,3 @@
-**Clases - Métodos en Python**
-
 En Python, una clase es una estructura de programación que se utiliza para definir un objeto y sus características. Una clase puede contener variables (también conocidas como atributos) y funciones (métodos) que operan en esas variables.
 
 En términos generales, una clase se utiliza como una plantilla para crear múltiples objetos que comparten las mismas características y comportamientos.
@@ -28,3 +26,8 @@ Los métodos se escriben de manera similar a las funciones en Python, pero se de
 
 Ahora, cuando ejecutemos el código, no obtendremos un resultado en la pantalla, por qué?
 Aún no hemos definido el objeto que tenga acceso a los atributos de nuestra clase y haya llamado al método que imprime el resultado.
+
+Bibliografía:
+
+
+
