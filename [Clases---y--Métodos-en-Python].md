@@ -15,7 +15,7 @@ Ahora, debemos asignarle **atributos** a nuestra **clase**, una **clase** puede 
          
 Dentro de las **clases** encontramos los **métodos**, un **método** es una función que está definida dentro de una **clase** y opera en los objetos creados a partir de esa **clase**.
 
-Los métodos se escriben de manera similar a las funciones en Python, pero se definen dentro de una **clase **utilizando la palabra clave **"def"**. Además, todos los métodos de una **clase **deben tener un primer parámetro llamado **"self"**, que se refiere al objeto que llama al método.
+Los métodos se escriben de manera similar a las funciones en Python, pero se definen dentro de una **clase** utilizando la palabra clave **"def"**. Además, todos los métodos de una **clase** deben tener un primer parámetro llamado **"self"**, que se refiere al objeto que llama al método.
 
      class Jugador:
          nombre = "Lionel Messi"   
