@@ -1,6 +1,6 @@
-En Python, los objetos son instancias de una clase. Cuando creamos una clase, definimos un conjunto de atributos y métodos que describen las propiedades y el comportamiento de los objetos que se crean a partir de ella. Podemos percibir en los objetos como cosas reales que nos rodean incorporadas en nuestro código.
+En Python, los **objetos** son instancias de una clase. Cuando creamos una **clase**, definimos un conjunto de **atributos** y **métodos** que describen las propiedades y el comportamiento de los **objetos** que se crean a partir de ella. Podemos percibir en los **objetos** como cosas reales que nos rodean incorporadas en nuestro código.
 
-Para explicar la manera de declarar un objeto en Python utilizaremos el ejemplo anterior de la clase **"Jugador"**:
+Para explicar la manera de declarar un **objeto** en Python utilizaremos el ejemplo anterior de la clase **"Jugador"**:
 
     class Jugador:
         nombre = "Lionel Messi"
@@ -9,9 +9,9 @@ Para explicar la manera de declarar un objeto en Python utilizaremos el ejemplo 
         def saludar(self):
           print(f"Hola, soy {self.nombre} y tengo {self.edad} años.")
 
-Por ejemplo, para acceder al atributo **"nombre"** de un objeto de la clase **"Jugador"**, se escribe **"obj.nombre"**, y para llamar al método **"saludar()"**, se escribe **"obj.saludar()"**, donde **"obj"** es el nombre que se le dio al objeto al momento de instanciar la clase.
+Por ejemplo, para acceder al atributo **"nombre"** de un **objeto** de la **clase** **"Jugador"**, se escribe **"obj.nombre"**, y para llamar al **método** **"saludar()"**, se escribe **"obj.saludar()"**, donde **"obj"** es el nombre que se le dio al **objeto** al momento de instanciar la **clase**.
 
-En el siguiente ejemplo, el objeto **"jugador1"** es una instancia de la clase **"Jugador"**, y por lo tanto tiene acceso a los atributos **"nombre"** y **"edad"**, y al método "**saludar()"**.
+En el siguiente ejemplo, el **objeto** **"jugador1"** es una instancia de la clase **"Jugador"**, y por lo tanto tiene acceso a los **atributos** **"nombre"** y **"edad"**, y al método "**saludar()"**.
 
     class Jugador:
         nombre = "Lionel Messi"
@@ -27,7 +27,7 @@ En el siguiente ejemplo, el objeto **"jugador1"** es una instancia de la clase *
     
     # Salida: Hola, soy Lionel Messi y tengo 35 años.
 
-Por otro lado, los métodos también pueden recibir parámetros adicionales además de **"self"**, que pueden ser utilizados dentro del método para realizar operaciones. Estos parámetros se especifican entre los paréntesis cuando definimos un método, por ejemplo:
+Por otro lado, los métodos también pueden recibir parámetros adicionales además de **"self"**, que pueden ser utilizados dentro del **método** para realizar operaciones. Estos parámetros se especifican entre los paréntesis cuando definimos un **método**, por ejemplo:
 
     class Jugador:
         nombre = "Lionel Messi"
@@ -43,7 +43,7 @@ Por otro lado, los métodos también pueden recibir parámetros adicionales adem
 
     # Salida: Hola, soy Lionel Messi tengo 35 años y juego en el PSG.
 
-Los objetos son dinámicos y pueden cambiar de clase, lo que significa que se pueden modificar los atributos y métodos de un objeto después de que se crea. Además, los objetos pueden ser pasados como argumentos a funciones y métodos, y pueden ser almacenados en listas, diccionarios y otros contenedores de datos.
+Los **objetos** son dinámicos y pueden cambiar de **clase**, lo que significa que se pueden modificar los **atributos** y **métodos** de un **objeto** después de que se crea. Además, los **objetos** pueden ser pasados como argumentos a funciones y **métodos**, y pueden ser almacenados en listas, diccionarios y otros contenedores de datos.
 
 
 
