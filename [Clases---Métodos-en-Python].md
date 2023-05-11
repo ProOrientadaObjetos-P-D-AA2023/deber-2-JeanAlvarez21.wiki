@@ -29,5 +29,6 @@ Aún no hemos definido el objeto que tenga acceso a los atributos de nuestra cla
 
 Bibliografía:
 
+https://pythones.net/clases-y-metodos-python-oop/#Sintaxis_de_clases_en_python_y_algunos_ejemplos
 
-
+https://tutorial.recursospython.com/clases/
