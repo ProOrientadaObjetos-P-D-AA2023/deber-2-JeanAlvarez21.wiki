@@ -24,8 +24,10 @@ En el siguiente ejemplo, el objeto **"jugador1"** es una instancia de la clase *
     jugador1 = Jugador()     # Creamos un objeto de la clase "Jugador", en este caso se llamará "jugador 1"
 
     jugador1.saludar()       # Llamaremos al método "saludar()" de la siguiente manera
+    
+    # Salida: Hola, soy Lionel Messi y tengo 35 años.
 
-Por otro lado, los métodos también pueden recibir parámetros adicionales además de self, que pueden ser utilizados dentro del método para realizar operaciones. Estos parámetros se especifican entre los paréntesis cuando definimos un método, por ejemplo:
+Por otro lado, los métodos también pueden recibir parámetros adicionales además de **"self"**, que pueden ser utilizados dentro del método para realizar operaciones. Estos parámetros se especifican entre los paréntesis cuando definimos un método, por ejemplo:
 
     class Jugador:
         nombre = "Lionel Messi"
@@ -39,6 +41,7 @@ Por otro lado, los métodos también pueden recibir parámetros adicionales adem
   
     jugador1.saludar("PSG")      # Aqui proporcionamos el parámetro que pasaremos a la variable "equipo"
 
+    # Salida: Hola, soy Lionel Messi tengo 35 años y juego en el PSG.
 
 Los objetos son dinámicos y pueden cambiar de clase, lo que significa que se pueden modificar los atributos y métodos de un objeto después de que se crea. Además, los objetos pueden ser pasados como argumentos a funciones y métodos, y pueden ser almacenados en listas, diccionarios y otros contenedores de datos.
 
