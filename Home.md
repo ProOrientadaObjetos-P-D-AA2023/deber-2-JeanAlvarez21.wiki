@@ -4,7 +4,7 @@
 
 ## Programación Orientada a Objetos (POO)
 
-### ##  Carrera de computación - Segundo ciclo 
+### Carrera de computación - Segundo ciclo 
 
 ***
 
