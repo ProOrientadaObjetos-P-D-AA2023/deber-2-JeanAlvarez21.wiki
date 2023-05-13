@@ -1,17 +1,22 @@
 # Universidad Técnica Particular de Loja
 
 ***
-
-## Programación Orientada a Objetos (POO)
-
 ### Carrera de computación - Segundo ciclo 
 
 ***
 
-**Docente:** Wayner Xavier Bustamante Granda
+## Materia:
+Programación Orientada a Objetos (POO)
 
-**Estudiante:** Jean Carlo Alvarez Torres
+## Tema:
+ Clases y objetos en Python
 
-**Paralelo:** D
+## **Estudiante:** 
+Jean Carlo Alvarez Torres
+
+## **Docente:**
+ Wayner Xavier Bustamante Granda
+
+## **Paralelo:** D
 
 
