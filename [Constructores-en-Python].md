@@ -27,7 +27,8 @@ _**Ejemplo:**_
     def saludar(self):
         print(f"Hola, soy {self.nombre} y tengo {self.edad} años.")
 
-    jugador1 = Jugador("Lionel Messi", 35)    # Creamos el objeto y le damos el valor de los parámetros que declaramos en el constructor
+    jugador1 = Jugador("Lionel Messi", 35)    # Creamos el objeto y le damos el valor de los parámetros 
+                                              que declaramos en el constructor
 
     jugador1.saludar()                        # Llamamos el método "saludar()"
 
