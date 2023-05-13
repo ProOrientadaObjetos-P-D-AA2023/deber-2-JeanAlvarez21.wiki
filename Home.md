@@ -1,7 +1,17 @@
-
-#  Carrera de computación - Segundo ciclo 
+# Universidad Técnica Particular de Loja
 
 ***
 
-##  Autor: Jean Carlo Alvarez Torres
-## Paralelo: D
+## Programación Orientada a Objetos (POO)
+
+### ##  Carrera de computación - Segundo ciclo 
+
+***
+
+**Docente:** Wayner Xavier Bustamante Granda
+
+**Estudiante:** Jean Carlo Alvarez Torres
+
+**Paralelo:** D
+
+
